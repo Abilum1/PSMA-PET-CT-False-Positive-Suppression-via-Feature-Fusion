@@ -1,0 +1,16 @@
+{
+  "epochs": 12,
+  "steps_per_epoch": 96,
+  "batch": 2,
+  "seed": 20261124,
+  "centers_per_train_exam": 12,
+  "weight": "sqrt sampled train voxel ratio clipped [1,64]",
+  "input": "PET and CT with native adjacent layers",
+  "checkpoint": "fixed final epoch",
+  "threshold": 0.5,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "torch": "2.5.1+cu124",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "manifest_sha256": "37e576c64cf0f238a5d70ce1cd08aa8b5918c946588f29b8c574ce178cb42b7a"
+}

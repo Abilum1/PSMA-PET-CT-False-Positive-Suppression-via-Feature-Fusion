@@ -1,0 +1,70 @@
+Independent audit 10/80 examinations
+Independent audit 20/80 examinations
+Independent audit 30/80 examinations
+Independent audit 40/80 examinations
+Independent audit 50/80 examinations
+Independent audit 60/80 examinations
+Independent audit 70/80 examinations
+Independent audit 80/80 examinations
+[
+  {
+    "scope": "all",
+    "method": "raw",
+    "exams": 80,
+    "patients": 50,
+    "tp": 1922,
+    "fp": 6854,
+    "fn": 1452,
+    "recall": 0.5696502667457024,
+    "fp_per_exam": 85.675,
+    "precision": 0.2190063810391978,
+    "positive_patient_dice": 0.14205233946916848,
+    "recall_1to2_slices": 0.3620178041543027,
+    "n_1to2_slices": 674
+  },
+  {
+    "scope": "all",
+    "method": "volume",
+    "exams": 80,
+    "patients": 50,
+    "tp": 1847,
+    "fp": 4114,
+    "fn": 1527,
+    "recall": 0.54742145820984,
+    "fp_per_exam": 51.425,
+    "precision": 0.3098473410501594,
+    "positive_patient_dice": 0.14222965761133535,
+    "recall_1to2_slices": 0.34421364985163205,
+    "n_1to2_slices": 674
+  },
+  {
+    "scope": "all",
+    "method": "pet",
+    "exams": 80,
+    "patients": 50,
+    "tp": 1872,
+    "fp": 3888,
+    "fn": 1502,
+    "recall": 0.5548310610551275,
+    "fp_per_exam": 48.6,
+    "precision": 0.325,
+    "positive_patient_dice": 0.15721742169349004,
+    "recall_1to2_slices": 0.3545994065281899,
+    "n_1to2_slices": 674
+  },
+  {
+    "scope": "all",
+    "method": "pet_ct",
+    "exams": 80,
+    "patients": 50,
+    "tp": 1845,
+    "fp": 2770,
+    "fn": 1529,
+    "recall": 0.5468286899822169,
+    "fp_per_exam": 34.625,
+    "precision": 0.39978331527627303,
+    "positive_patient_dice": 0.1886792556586543,
+    "recall_1to2_slices": 0.34421364985163205,
+    "n_1to2_slices": 674
+  }
+]

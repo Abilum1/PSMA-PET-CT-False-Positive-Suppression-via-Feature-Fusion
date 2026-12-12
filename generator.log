@@ -1,0 +1,65 @@
+Fold 1 epoch 1/12 loss 0.65235
+Fold 1 epoch 2/12 loss 0.59836
+Fold 1 epoch 3/12 loss 0.57177
+Fold 1 epoch 4/12 loss 0.55105
+Fold 1 epoch 5/12 loss 0.53948
+Fold 1 epoch 6/12 loss 0.52636
+Fold 1 epoch 7/12 loss 0.51977
+Fold 1 epoch 8/12 loss 0.51006
+Fold 1 epoch 9/12 loss 0.50772
+Fold 1 epoch 10/12 loss 0.50131
+Fold 1 epoch 11/12 loss 0.49561
+Fold 1 epoch 12/12 loss 0.49317
+Fold 1 generator complete
+Fold 2 epoch 1/12 loss 0.71541
+Fold 2 epoch 2/12 loss 0.63919
+Fold 2 epoch 3/12 loss 0.59965
+Fold 2 epoch 4/12 loss 0.57750
+Fold 2 epoch 5/12 loss 0.55582
+Fold 2 epoch 6/12 loss 0.54593
+Fold 2 epoch 7/12 loss 0.53295
+Fold 2 epoch 8/12 loss 0.51992
+Fold 2 epoch 9/12 loss 0.51640
+Fold 2 epoch 10/12 loss 0.51167
+Fold 2 epoch 11/12 loss 0.49762
+Fold 2 epoch 12/12 loss 0.49777
+Fold 2 generator complete
+Fold 3 epoch 1/12 loss 0.64120
+Fold 3 epoch 2/12 loss 0.58415
+Fold 3 epoch 3/12 loss 0.55810
+Fold 3 epoch 4/12 loss 0.54348
+Fold 3 epoch 5/12 loss 0.53339
+Fold 3 epoch 6/12 loss 0.52383
+Fold 3 epoch 7/12 loss 0.51741
+Fold 3 epoch 8/12 loss 0.51104
+Fold 3 epoch 9/12 loss 0.51047
+Fold 3 epoch 10/12 loss 0.51130
+Fold 3 epoch 11/12 loss 0.50233
+Fold 3 epoch 12/12 loss 0.49181
+Fold 3 generator complete
+Fold 4 epoch 1/12 loss 0.66695
+Fold 4 epoch 2/12 loss 0.60204
+Fold 4 epoch 3/12 loss 0.57376
+Fold 4 epoch 4/12 loss 0.55310
+Fold 4 epoch 5/12 loss 0.54065
+Fold 4 epoch 6/12 loss 0.52813
+Fold 4 epoch 7/12 loss 0.52214
+Fold 4 epoch 8/12 loss 0.51680
+Fold 4 epoch 9/12 loss 0.51213
+Fold 4 epoch 10/12 loss 0.50249
+Fold 4 epoch 11/12 loss 0.49891
+Fold 4 epoch 12/12 loss 0.49916
+Fold 4 generator complete
+Fold 5 epoch 1/12 loss 0.68745
+Fold 5 epoch 2/12 loss 0.62158
+Fold 5 epoch 3/12 loss 0.59076
+Fold 5 epoch 4/12 loss 0.56628
+Fold 5 epoch 5/12 loss 0.55121
+Fold 5 epoch 6/12 loss 0.53842
+Fold 5 epoch 7/12 loss 0.52814
+Fold 5 epoch 8/12 loss 0.52264
+Fold 5 epoch 9/12 loss 0.51540
+Fold 5 epoch 10/12 loss 0.50876
+Fold 5 epoch 11/12 loss 0.50503
+Fold 5 epoch 12/12 loss 0.50141
+Fold 5 generator complete

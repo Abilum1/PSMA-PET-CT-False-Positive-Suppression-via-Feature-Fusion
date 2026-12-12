@@ -1,0 +1,14 @@
+{
+  "masks": 320,
+  "exams": 80,
+  "patients": 50,
+  "checkpoints": 5,
+  "methods": [
+    "raw",
+    "volume",
+    "pet",
+    "pet_ct"
+  ],
+  "reference_lesions": 3374,
+  "independent_audit": "pass"
+}
